@@ -1,7 +1,20 @@
 export class Player {
-    constructor() {
-      
-    }
-  
-    
+  constructor(name, level) {
+    this.name = name;
+    this.level = level;
   }
+
+  info() {
+    console.log(`${this.name} has reached Level ${this.level}!`);
+  }
+
+  levelUp() {
+    this.level += 1;
+    console.log(`${this.name} has leveled up! Now is Level ${this.level}`);
+  }
+}
+
+const player1 = new Player("Luffy", 19);
+player1.info();     
+player1.levelUp();  
+player1.info();     
